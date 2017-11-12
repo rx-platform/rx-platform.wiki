@@ -49,3 +49,5 @@ On Windows machines this is the main function example:
 	}
 
 #+END_EXAMPLE
+
+For more information about hte code see documentation repository wiki at [[https://github.com/rx-platform/rx-docs/wiki][https://github.com/rx-platform/rx-docs/wiki]]
